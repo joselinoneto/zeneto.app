@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tinderela 🚀 — SC Trade Intel, a grounded AI trading assistant</title>
+  <meta name="description" content="Tinderela (SC Trade Intel) answers Star Citizen traders' questions with live, verifiable market data — an MCP server with 14 tools, four specialised subagents and a bilingual Discord bot running on a Raspberry Pi, built end to end with Claude Code." />
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tinderela 🚀 — SC Trade Intel" />
+  <meta property="og:description" content="A grounded AI trading assistant for Star Citizen: live commodity prices, trade routes and refining advice with provenance on every number. MCP server, subagents and a Discord bot on a Raspberry Pi." />
+  <meta property="og:url" content="https://zeneto.app/tinderela/" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232b2450'/%3E%3Ctext x='50' y='70' font-size='55' text-anchor='middle'%3E🚀%3C/text%3E%3C/svg%3E" />
+  <link rel="canonical" href="https://zeneto.app/tinderela/" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    /* Tinderela accent: deep-space violet instead of football green */
+    :root {
+      --green: #6d5ae6;
+      --green-dark: #5a46d6;
+      --green-deep: #3d2fa0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --green: #9d8cff;
+        --green-dark: #8672ff;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Nav ===== -->
+  <header class="nav">
+    <a class="nav-brand" href="#top">
+      <span aria-hidden="true">🚀</span>
+      <span>Tinderela</span>
+    </a>
+    <nav class="nav-links">
+      <a href="../">Portfolio</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#research">Research</a>
+      <a class="nav-cta" href="https://github.com/joselinoneto/tinderela">GitHub</a>
+    </nav>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="portfolio-hero" id="top">
+    <h1>Tinderela</h1>
+    <p class="hero-tagline">SC Trade Intel — a grounded AI trading assistant for Star&nbsp;Citizen.</p>
+    <p class="hero-sub">
+      Where do I sell this ore? What&rsquo;s the best run for my ship and budget?
+      Tinderela answers traders&rsquo; questions in Portuguese or English with
+      live, verifiable market data — an MCP server, four specialised subagents
+      and a Discord bot running continuously on a Raspberry&nbsp;Pi, built end
+      to end with Claude&nbsp;Code.
+    </p>
+    <div class="hero-links">
+      <a class="btn" href="https://github.com/joselinoneto/tinderela" aria-label="Tinderela on GitHub">
+        <svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true" fill="currentColor">
+          <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+        </svg>
+        <span>View on GitHub</span>
+      </a>
+      <a class="btn btn-ghost" href="https://github.com/joselinoneto/tinderela/blob/main/docs/project-report.md">Read the full report &rarr;</a>
+    </div>
+    <p class="hero-trust">No invented numbers. Every figure comes from a live tool call — with its age, source terminal and game version attached.</p>
+  </section>
+
+  <!-- ===== Stats strip ===== -->
+  <section class="stats">
+    <div><strong>14</strong><span>MCP tools</span></div>
+    <div><strong>4</strong><span>Specialised subagents</span></div>
+    <div><strong>2</strong><span>Languages (PT &amp; EN)</span></div>
+    <div><strong>1&nbsp;GB</strong><span>Raspberry Pi 3 it runs on</span></div>
+  </section>
+
+  <!-- ===== What it is ===== -->
+  <section class="report">
+    <h2>A research project with real users</h2>
+    <p>
+      Tinderela started after finishing Anthropic&rsquo;s courses on building
+      with large language models. The goal: test whether the patterns those
+      courses teach — tool grounding, MCP, multi-agent decomposition, model
+      tiering, AI-assisted development — survive contact with a messy,
+      real-world data source and a real user community.
+    </p>
+    <p>
+      The domain is Star Citizen&rsquo;s player-driven commodity economy.
+      Prices are crowdsourced by players and reported to
+      <a href="https://uexcorp.space">UEX Corp</a>, which makes the data
+      plentiful but also stale, inconsistent and occasionally wrong — exactly
+      the environment where an ungrounded language model fails silently,
+      producing plausible prices from training data that is months out of
+      date. The users are a group of friends the author plays with, whose
+      recurring questions (&ldquo;where do I sell this ore&rdquo;, &ldquo;what&rsquo;s
+      the best run for my ship and budget&rdquo;) provided a natural problem
+      statement and a genuine, bilingual field test.
+    </p>
+    <p>
+      The result is a working system: every price, route and profit figure the
+      assistant states is <strong>traceable to a live tool call</strong>, and every
+      answer carries the data&rsquo;s age, source terminal and game version so
+      players can judge freshness themselves.
+    </p>
+  </section>
+
+  <!-- ===== Architecture ===== -->
+  <section class="features" id="architecture">
+    <h2>Architecture</h2>
+    <p class="section-sub">Five layers, each independently testable.</p>
+
+    <div class="feature-grid">
+      <article class="feature">
+        <div class="feature-icon">🗄️</div>
+        <h3>UEX client &amp; cache</h3>
+        <p>A typed TypeScript client with a local rate limiter honouring the community API&rsquo;s quotas, retries, and an SQLite cache with per-data-class TTLs. Every cached record stores its <em>fetched_at</em> timestamp — provenance is preserved at the lowest layer, not reconstructed later.</p>
+      </article>
+
+      <article class="feature">
+        <div class="feature-icon">🔌</div>
+        <h3>MCP server — 14 tools</h3>
+        <p>Prices, routes, mining and trust tools, all validated with Zod schemas on input and output. Errors are explicit objects, never silent fallbacks, and entity resolution is bilingual so players can ask in Portuguese or English.</p>
+      </article>
+
+      <article class="feature">
+        <div class="feature-icon">🤖</div>
+        <h3>Agent layer</h3>
+        <p>Four subagents — route-planner, mining-advisor, market-analyst and data-validator — each with a system prompt, an explicit tool allowlist and a model assignment, plus slash commands for the most common requests.</p>
+      </article>
+
+      <article class="feature">
+        <div class="feature-icon">💬</div>
+        <h3>Interfaces</h3>
+        <p>Interactive Claude Code sessions; a Discord bot answering free-text questions through the Anthropic tool runner, with threaded conversations and per-user cooldowns; and a zero-LLM market scanner for the recurring &ldquo;anything interesting today?&rdquo;</p>
+      </article>
+
+      <article class="feature">
+        <div class="feature-icon">🍓</div>
+        <h3>Raspberry Pi deployment</h3>
+        <p>A multi-stage Docker build with two deploy modes — building natively on the Pi, or cross-building under QEMU and streaming the image over SSH — with the cache on a persistent volume and a 512&nbsp;MB memory cap.</p>
+      </article>
+
+      <article class="feature">
+        <div class="feature-icon">📏</div>
+        <h3>Honesty as design rules</h3>
+        <p>Heuristics are labelled as estimates in the tool output itself. Cargo handling is reported, never derived. Illegal commodities are flagged with jurisdiction risk. Suggested loads are clamped to the ship&rsquo;s actual capacity.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== Research hypotheses ===== -->
+  <section class="features" id="research">
+    <h2>Nine hypotheses under test</h2>
+    <p class="section-sub">Each idea from the courses, stated as a hypothesis with a validation criterion.</p>
+
+    <div class="feature-grid">
+      <article class="feature">
+        <span class="hypo-num">H1</span>
+        <h3>Grounding eliminates invented data</h3>
+        <p>An assistant required to obtain every figure from a tool call in the current session will not state stale or fabricated numbers.</p>
+      </article>
+
+      <article class="feature">
+        <span class="hypo-num">H2</span>
+        <h3>Provenance makes crowdsourced data usable</h3>
+        <p>Answers phrased as &ldquo;last reported at&rdquo; — never &ldquo;the price is&rdquo; — earn more trust, not less, by admitting uncertainty.</p>
+      </article>
+
+      <article class="feature">
+        <span class="hypo-num">H3</span>
+        <h3>MCP is a practical integration layer</h3>
+        <p>One server, written once, serves Claude Code sessions, four subagents and a Discord bot without modification.</p>
+      </article>
+
+      <article class="feature">
+        <span class="hypo-num">H4</span>
+        <h3>Restricted subagents improve reliability</h3>
+        <p>An agent that cannot call the wrong tool cannot produce the wrong class of answer — smaller error surface, auditable behaviour.</p>
+      </article>
+
+      <article class="feature">
+        <span class="hypo-num">H5</span>
+        <h3>A validation gate catches what one pass misses</h3>
+        <p>Every draft with prices, routes or profits passes through a data-validator that drops stale game versions and flags suspicious deviations.</p>
+      </article>
+
+      <article class="feature">
+        <span class="hypo-num">H6</span>
+        <h3>Model tiering controls cost</h3>
+        <p>Mechanical checking runs on a small, fast model while analytical work runs on a stronger one — without hurting answer quality.</p>
+      </article>
+
+      <article class="feature">
+        <span class="hypo-num">H7</span>
+        <h3>Not every problem needs a model</h3>
+        <p>A zero-LLM market scanner covers the deterministic use case in pure TypeScript: no tokens, ~6&nbsp;s cold, ~0.1&nbsp;s warm.</p>
+      </article>
+
+      <article class="feature">
+        <span class="hypo-num">H8</span>
+        <h3>Agents can run on minimal hardware</h3>
+        <p>The whole system runs continuously for the friend group on a Raspberry&nbsp;Pi&nbsp;3 with 1&nbsp;GB of RAM and a 512&nbsp;MB memory cap.</p>
+      </article>
+
+      <article class="feature">
+        <span class="hypo-num">H9</span>
+        <h3>AI-assisted development is viable end to end</h3>
+        <p>The entire codebase was built with Claude Code under an explicit, checked-in rules file — quality enforced by strict typing, schemas and offline tests.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== Findings ===== -->
+  <section class="privacy">
+    <div class="privacy-inner">
+      <h2>The most transferable finding</h2>
+      <p>
+        Grounding and provenance work — but only when <strong>enforced
+        structurally</strong>. The decisive mechanisms were rules the model cannot
+        bypass: schemas at every boundary, a validator gate between draft and
+        delivered answers, and tool output that carries its own metadata —
+        rather than prompt-level exhortations.
+      </p>
+      <p class="manifesto">
+        &ldquo;Honesty in an AI system is a property of its architecture —
+        not of its prompts.&rdquo;
+      </p>
+      <a class="link-arrow" href="https://github.com/joselinoneto/tinderela/blob/main/docs/project-report.md">Read the full project report &rarr;</a>
+    </div>
+  </section>
+
+  <!-- ===== GitHub CTA ===== -->
+  <section class="cta">
+    <h2>Explore the code</h2>
+    <p>TypeScript, MCP, the Anthropic SDK, Docker — and a CLAUDE.md that grew with every defect.</p>
+    <a class="btn" style="background:#fff;color:var(--green-deep)" href="https://github.com/joselinoneto/tinderela" aria-label="Tinderela on GitHub">
+      <svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true" fill="currentColor">
+        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+      </svg>
+      <span>github.com/joselinoneto/tinderela</span>
+    </a>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <p class="footer-disclaimer">
+      Tinderela (SC Trade Intel) is a strictly personal, non-commercial research
+      project. Market data &copy; <a href="https://uexcorp.space">UEX Corp</a> —
+      community-crowdsourced Star Citizen trade data; prices reflect the last
+      report submitted by players and can be stale or wrong. Star Citizen is a
+      product of Cloud Imperium Games; this project is <strong>unaffiliated fan
+      research</strong>. Built with Claude Code (Anthropic).
+    </p>
+    <p class="footer-meta">
+      &copy; 2026 José Neto
+      &middot; <a href="../">Portfolio</a>
+      &middot; <a href="https://github.com/joselinoneto/tinderela">GitHub</a>
+    </p>
+  </footer>
+
+</body>
+</html>

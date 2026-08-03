@@ -1,71 +1,47 @@
-# Just Football — Landing Page
+# zeneto.app — Personal Portfolio
 
-Static marketing site for the **Just Football** iOS / Apple Watch app, hosted on
-GitHub Pages at **https://zeneto.app**.
+Static personal site of **José Neto**, hosted on GitHub Pages at
+**https://zeneto.app**. The home page is a portfolio; each project gets its own
+section of the site.
 
-## Files
+## Structure
 
-| File | Purpose |
+| Path | Purpose |
 |------|---------|
-| `index.html` | Landing page (English) |
-| `privacy.html` | Privacy policy, English (linked from the App Store) |
-| `pt/index.html` | Landing page (Brazilian Portuguese) |
-| `pt/privacy.html` | Privacy policy (Brazilian Portuguese) |
-| `styles.css` | All styling (light + dark mode, responsive) — shared by both languages |
-| `assets/` | App icon and screenshots (`assets/screenshots/en/` and `assets/screenshots/pt/`) |
+| `index.html` | Portfolio home — intro + project cards |
+| `football/index.html` | Just Football landing page (English) |
+| `football/pt/index.html` | Just Football landing page (Brazilian Portuguese) |
+| `tinderela/index.html` | Tinderela (SC Trade Intel) project page |
+| `privacy.html` | Just Football privacy policy, English — **linked from the App Store, do not move** |
+| `pt/privacy.html` | Just Football privacy policy (Brazilian Portuguese) — same, do not move |
+| `pt/index.html` | Redirect stub → `/football/pt/` (the PT landing page's old URL) |
+| `styles.css` | All styling (light + dark mode, responsive) — shared by every page |
+| `assets/` | Just Football icon and screenshots (`assets/screenshots/en/` and `pt/`) |
 | `CNAME` | Custom domain for GitHub Pages (`zeneto.app`) |
 | `.nojekyll` | Tells GitHub Pages to serve files as-is (no Jekyll build) |
 
-## Languages
+## Projects
 
-The site is bilingual: English at `/` and Brazilian Portuguese at `/pt/`. Each page
-has a language switcher in the nav and `hreflang` alternate tags so search engines
-serve the right version. To edit copy, change the matching file in each language.
+- **Just Football** — iOS / Apple Watch app for the 2026 tournament.
+  Site at `/football/` (EN) and `/football/pt/` (PT), source at
+  [joselinoneto/football](https://github.com/joselinoneto/football).
+  The EN page auto-redirects Portuguese-speaking visitors to the PT version on
+  first visit (`jf-lang` in localStorage remembers a manual choice).
+- **Tinderela (SC Trade Intel)** — grounded AI trading assistant for Star
+  Citizen: MCP server, subagents and a Discord bot on a Raspberry Pi.
+  Page at `/tinderela/`, source at
+  [joselinoneto/tinderela](https://github.com/joselinoneto/tinderela); the page
+  is a summary of that repo's `docs/project-report.md`.
 
-## Deploy to GitHub Pages
+To add a new project: create `<project>/index.html` (reuse `styles.css` — the
+portfolio/report classes are at the bottom), then add a card to the
+`.project-grid` in `index.html`.
 
-```sh
-cd footballWeb
-git init
-git add .
-git commit -m "Just Football landing page"
-git branch -M main
-# Create a repo first, e.g. `gh repo create footballWeb --public --source=. --remote=origin`
-git remote add origin git@github.com:joselinoneto/footballWeb.git
-git push -u origin main
-```
+## Deploy
 
-Then on GitHub: **Settings → Pages → Build and deployment**
-
-- **Source:** Deploy from a branch
-- **Branch:** `main` / `root`
-
-The `CNAME` file already sets the custom domain, so the "Custom domain" box will
-auto-fill with `zeneto.app`. Tick **Enforce HTTPS** once the certificate is issued
-(can take a few minutes to an hour).
-
-## Custom domain DNS (zeneto.app)
-
-`zeneto.app` is an apex/root domain, so add these **A records** at your DNS provider,
-pointing to GitHub Pages:
-
-```
-185.199.108.153
-185.199.109.153
-185.199.110.153
-185.199.111.153
-```
-
-(Optionally add the matching AAAA / IPv6 records `2606:50c0:8000::153` … `8003::153`.)
-
-If you also want `www.zeneto.app` to work, add a **CNAME record**:
-
-```
-www  ->  joselinoneto.github.io
-```
-
-DNS changes can take up to a few hours to propagate. Verify the domain under
-**Settings → Pages** after the records resolve.
+Pushing to `main` deploys automatically (GitHub Pages, branch `main` / root).
+The `CNAME` file sets the custom domain; DNS A records point the apex at GitHub
+Pages (185.199.108–111.153).
 
 ## Local preview
 

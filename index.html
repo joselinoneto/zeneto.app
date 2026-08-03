@@ -3,36 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- Send Portuguese-speaking visitors to /pt/ on first visit; a manual choice via
-       the language switcher (stored in localStorage) always wins. -->
-  <script>
-    (function () {
-      try {
-        var pref = localStorage.getItem('jf-lang');
-        if (pref === 'en') return;                       // user chose English — stay
-        if (pref === 'pt') { location.replace('pt/'); return; }
-        var lang = (navigator.language || navigator.userLanguage || '').toLowerCase();
-        if (lang.indexOf('pt') === 0) location.replace('pt/');
-      } catch (e) {}
-    })();
-  </script>
-  <title>Just Football ⚽ — The 2026 tournament, nothing else.</title>
-  <meta name="description" content="The simplest way to follow the 2026 international football tournament on iPhone and Apple Watch. All 48 teams, all 12 groups, all 104 matches — the full knockout bracket, group tables, live scores, widgets and Live Activities. No ads. No accounts. No tracking." />
+  <title>José Neto — Software Engineer</title>
+  <meta name="description" content="Personal portfolio of José Neto. I build small, focused software: iOS apps for Apple platforms and grounded AI systems — shipped end to end, from idea to the App Store or a Raspberry Pi." />
 
   <!-- Open Graph / social -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Just Football ⚽" />
-  <meta property="og:description" content="The 2026 tournament, nothing else. The full knockout bracket, group tables, live scores, widgets and Live Activities on iPhone and Apple Watch. No ads. No accounts. No tracking." />
-  <meta property="og:image" content="https://zeneto.app/assets/icon.png" />
+  <meta property="og:title" content="José Neto — Software Engineer" />
+  <meta property="og:description" content="I build small, focused software: iOS apps and grounded AI systems, shipped end to end." />
   <meta property="og:url" content="https://zeneto.app/" />
-  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:card" content="summary" />
 
-  <link rel="icon" type="image/png" href="assets/icon.png" />
-  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231f8a4c'/%3E%3Ctext x='50' y='72' font-size='60' font-family='-apple-system,sans-serif' font-weight='800' text-anchor='middle' fill='white'%3EZ%3C/text%3E%3C/svg%3E" />
   <link rel="canonical" href="https://zeneto.app/" />
-  <link rel="alternate" hreflang="en" href="https://zeneto.app/" />
-  <link rel="alternate" hreflang="pt-BR" href="https://zeneto.app/pt/" />
-  <link rel="alternate" hreflang="x-default" href="https://zeneto.app/" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -40,216 +22,100 @@
   <!-- ===== Nav ===== -->
   <header class="nav">
     <a class="nav-brand" href="#top">
-      <img src="assets/icon.png" alt="Just Football app icon" width="32" height="32" />
-      <span>Just Football</span>
+      <span>José Neto</span>
     </a>
     <nav class="nav-links">
-      <a href="#features">Features</a>
-      <a href="#privacy">Privacy</a>
-      <span class="lang"><strong>EN</strong> · <a href="pt/" hreflang="pt-BR" onclick="try{localStorage.setItem('jf-lang','pt')}catch(e){}">PT</a></span>
-      <a class="nav-cta" href="https://77a.it/futebol-download">Download</a>
+      <a href="#projects">Projects</a>
+      <a href="mailto:joselinoneto@gmail.com">Contact</a>
+      <a class="nav-cta" href="https://github.com/joselinoneto">GitHub</a>
     </nav>
   </header>
 
   <!-- ===== Hero ===== -->
-  <section class="hero" id="top">
-    <div class="hero-copy">
-      <img class="hero-icon" src="assets/icon.png" alt="Just Football app icon" width="104" height="104" />
-      <h1>Just Football</h1>
-      <p class="hero-tagline">The 2026 tournament, nothing else.</p>
-      <p class="hero-sub">
-        All 48 teams. All 12 groups. Every one of the 104 matches — the full
-        knockout bracket, group tables, and live scores on your iPhone and
-        Apple&nbsp;Watch.
-      </p>
-      <div class="hero-actions">
-        <a class="appstore-badge" href="https://77a.it/futebol-download" aria-label="Download on the App Store">
-          <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" fill="currentColor">
-            <path d="M16.36 12.78c-.02-2.27 1.85-3.36 1.94-3.41-1.06-1.55-2.7-1.76-3.29-1.78-1.4-.14-2.73.82-3.44.82-.71 0-1.8-.8-2.96-.78-1.52.02-2.93.88-3.71 2.24-1.58 2.74-.4 6.8 1.13 9.02.75 1.09 1.64 2.31 2.81 2.27 1.13-.05 1.55-.73 2.92-.73 1.36 0 1.75.73 2.94.71 1.21-.02 1.98-1.11 2.72-2.21.86-1.27 1.21-2.5 1.23-2.56-.03-.01-2.36-.9-2.39-3.58zM14.13 5.93c.62-.76 1.05-1.8.93-2.86-.9.04-2 .6-2.65 1.35-.58.67-1.09 1.74-.95 2.76 1.01.08 2.04-.51 2.67-1.25z"/>
-          </svg>
-          <span>
-            <small>Download on the</small>
-            <strong>App Store</strong>
-          </span>
-        </a>
-      </div>
-      <p class="hero-trust">No ads. No accounts. No tracking. Just football.</p>
-    </div>
-
-    <div class="hero-shot">
-      <div class="phone">
-        <img src="assets/screenshots/en/home.png" alt="The Just Football schedule, showing today's matches with live scores" loading="eager" />
-      </div>
+  <section class="portfolio-hero" id="top">
+    <h1>Hi, I&rsquo;m José Neto.</h1>
+    <p class="hero-tagline">I build small, focused software.</p>
+    <p class="hero-sub">
+      Apps for iPhone and Apple Watch, and AI systems grounded in real data —
+      designed, built and shipped end to end, from idea to the App&nbsp;Store or
+      to a Raspberry&nbsp;Pi humming in the corner.
+    </p>
+    <div class="hero-links">
+      <a class="btn" href="https://github.com/joselinoneto" aria-label="José Neto on GitHub">
+        <svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true" fill="currentColor">
+          <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+        </svg>
+        <span>github.com/joselinoneto</span>
+      </a>
+      <a class="btn btn-ghost" href="mailto:joselinoneto@gmail.com">Say hello</a>
     </div>
   </section>
 
-  <!-- ===== Stats strip ===== -->
-  <section class="stats">
-    <div><strong>48</strong><span>Teams</span></div>
-    <div><strong>12</strong><span>Groups</span></div>
-    <div><strong>104</strong><span>Matches</span></div>
-    <div><strong>0</strong><span>Ads &amp; trackers</span></div>
-  </section>
+  <!-- ===== Projects ===== -->
+  <section class="projects" id="projects">
+    <h2>Projects</h2>
+    <p class="section-sub">Things I&rsquo;ve built and shipped for real people to use.</p>
 
-  <!-- ===== Features ===== -->
-  <section class="features" id="features">
-    <h2>Everything you need. Nothing you don't.</h2>
-    <p class="section-sub">Built for the one tournament that matters this summer.</p>
+    <div class="project-grid">
 
-    <div class="feature-grid">
-      <article class="feature">
-        <div class="feature-icon">🏆</div>
-        <h3>The full knockout bracket</h3>
-        <p>A dedicated Matches tab lays out every knockout round, from the round of 32 to the final, filling in as teams advance. Ties decided in extra time or on penalties are marked, with the shootout score.</p>
-      </article>
-
-      <article class="feature">
-        <div class="feature-icon">📊</div>
-        <h3>Group tables for all 12</h3>
-        <p>The Group Stage tab keeps every group's standings current — played, goal difference, and points — so you always know who's on course to go through.</p>
-      </article>
-
-      <article class="feature">
-        <div class="feature-icon">⭐️</div>
-        <h3>Make it your team</h3>
-        <p>Pick a favorite in Settings and the whole app takes on its flag's color as the accent — and it carries across to your Home Screen widget and Live Activity too.</p>
-      </article>
-
-      <article class="feature">
-        <div class="feature-icon">⚡️</div>
-        <h3>Live the moment it kicks off</h3>
-        <p>Matches are flagged the instant they start, with a running match clock and final scores the second the whistle blows. Live games float to the top.</p>
-      </article>
-
-      <article class="feature">
-        <div class="feature-icon">🔄</div>
-        <h3>Scores that update themselves</h3>
-        <p>Live scores and goals refresh on their own while a match is in play. No pull-to-refresh, no waiting.</p>
-      </article>
-
-      <article class="feature">
-        <div class="feature-icon">⏱️</div>
-        <h3>Goal-by-goal timeline</h3>
-        <p>Tap any match for its full timeline — scorer, minute, and penalty or own-goal markers — across every stage from the groups to the final.</p>
-      </article>
-
-      <article class="feature">
-        <div class="feature-icon">🕓</div>
-        <h3>In your time zone</h3>
-        <p>Every kickoff is shown in your local time. Matches are grouped by day, today is pinned, and completed days read latest-first.</p>
-      </article>
-
-      <article class="feature">
-        <div class="feature-icon">📲</div>
-        <h3>Home Screen widgets</h3>
-        <p>Three sizes — flag, country code, and score per team. Follow today's fixtures or a team you love, with group letters during the group stage. They refresh on their own.</p>
-      </article>
-
-      <article class="feature">
-        <div class="feature-icon">🏝️</div>
-        <h3>Live Activities</h3>
-        <p>Track a match in play right from the Lock Screen and Dynamic Island, with the live score and match clock. Tap to jump straight to the match.</p>
-      </article>
-
-      <article class="feature">
-        <div class="feature-icon">⌚️</div>
-        <h3>On your wrist</h3>
-        <p>Glance at the schedule and live scores on Apple Watch — with the same extra-time and penalty result notes you see on your phone.</p>
-      </article>
-
-      <article class="feature">
-        <div class="feature-icon">✈️</div>
-        <h3>Works offline</h3>
-        <p>The full schedule lives on your device and refreshes when you open the app — so it's ready even when the signal isn't.</p>
-      </article>
-
-      <article class="feature">
-        <div class="feature-icon">💎</div>
-        <h3>A Liquid Glass interface</h3>
-        <p>A section switcher and filter chips that feel right at home on iOS&nbsp;26. Light and dark mode, localized in English and Brazilian Portuguese.</p>
-      </article>
-    </div>
-  </section>
-
-  <!-- ===== Showcase ===== -->
-  <section class="showcase">
-    <h2>Made for every screen you own</h2>
-    <p class="section-sub">iPhone, Apple Watch, the Home Screen, and the Lock Screen.</p>
-    <div class="shot-row">
-      <figure class="shot">
-        <div class="phone phone-sm">
-          <img src="assets/screenshots/en/knockout.png" alt="The Matches tab knockout bracket" loading="lazy" />
+      <article class="project-card">
+        <div class="project-head">
+          <img src="assets/icon.png" alt="Just Football app icon" width="56" height="56" />
+          <div>
+            <h3>Just Football</h3>
+            <p class="project-kicker">iOS &amp; Apple Watch app</p>
+          </div>
         </div>
-        <figcaption>Knockout bracket</figcaption>
-      </figure>
-      <figure class="shot">
-        <div class="phone phone-sm">
-          <img src="assets/screenshots/en/groups.png" alt="The Group Stage tab with all 12 group tables" loading="lazy" />
+        <p>
+          The 2026 tournament, nothing else. All 48 teams, all 12 groups, every
+          one of the 104 matches — the full knockout bracket, live scores,
+          Home Screen widgets and Live Activities. No ads, no accounts, no
+          tracking. Free on the App&nbsp;Store, in English and Brazilian
+          Portuguese.
+        </p>
+        <div class="project-tags">
+          <span>Swift</span><span>iOS</span><span>watchOS</span><span>WidgetKit</span><span>Live Activities</span>
         </div>
-        <figcaption>Group tables</figcaption>
-      </figure>
-      <figure class="shot">
-        <div class="phone phone-sm">
-          <img src="assets/screenshots/en/home-dark.png" alt="Just Football in dark mode" loading="lazy" />
+        <div class="project-links">
+          <a href="football/">Visit the site &rarr;</a>
+          <a href="https://github.com/joselinoneto/football">GitHub</a>
+          <a href="https://77a.it/futebol-download">App Store</a>
         </div>
-        <figcaption>Dark mode</figcaption>
-      </figure>
-      <figure class="shot shot-extra">
-        <img class="raw-shot" src="assets/screenshots/en/widget.png" alt="Home Screen widgets" loading="lazy" />
-        <figcaption>Home Screen widgets</figcaption>
-      </figure>
-      <figure class="shot shot-extra">
-        <img class="raw-shot watch" src="assets/screenshots/en/watch.png" alt="Just Football on Apple Watch" loading="lazy" />
-        <figcaption>Apple Watch</figcaption>
-      </figure>
-    </div>
-  </section>
+      </article>
 
-  <!-- ===== Privacy ===== -->
-  <section class="privacy" id="privacy">
-    <div class="privacy-inner">
-      <h2>Your business, not ours.</h2>
-      <p>
-        Just Football collects <strong>nothing</strong>. No analytics, no tracking, no
-        third-party SDKs, no account to create. The app only downloads the public
-        tournament schedule and caches it on your device.
-      </p>
-      <p class="manifesto">
-        “No ads. No authentication. No tracking. No pink football boots. No soccer.
-        Just football.”
-      </p>
-      <a class="link-arrow" href="privacy.html">Read the privacy policy &rarr;</a>
-    </div>
-  </section>
+      <article class="project-card">
+        <div class="project-head">
+          <div class="project-emoji" aria-hidden="true">🚀</div>
+          <div>
+            <h3>Tinderela</h3>
+            <p class="project-kicker">SC Trade Intel — grounded AI trading assistant</p>
+          </div>
+        </div>
+        <p>
+          An AI assistant that answers Star Citizen traders&rsquo; questions with
+          live, verifiable market data — never invented numbers. An MCP server
+          with 14 tools, four specialised subagents and a bilingual Discord bot,
+          running on a 1&nbsp;GB Raspberry&nbsp;Pi and built end to end with
+          Claude&nbsp;Code.
+        </p>
+        <div class="project-tags">
+          <span>TypeScript</span><span>MCP</span><span>Claude API</span><span>Discord</span><span>Docker</span><span>Raspberry Pi</span>
+        </div>
+        <div class="project-links">
+          <a href="tinderela/">Read the project page &rarr;</a>
+          <a href="https://github.com/joselinoneto/tinderela">GitHub</a>
+        </div>
+      </article>
 
-  <!-- ===== Download CTA ===== -->
-  <section class="cta">
-    <h2>Ready for kickoff?</h2>
-    <p>Free on the App Store. iPhone and Apple Watch.</p>
-    <a class="appstore-badge" href="https://77a.it/futebol-download" aria-label="Download on the App Store">
-      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" fill="currentColor">
-        <path d="M16.36 12.78c-.02-2.27 1.85-3.36 1.94-3.41-1.06-1.55-2.7-1.76-3.29-1.78-1.4-.14-2.73.82-3.44.82-.71 0-1.8-.8-2.96-.78-1.52.02-2.93.88-3.71 2.24-1.58 2.74-.4 6.8 1.13 9.02.75 1.09 1.64 2.31 2.81 2.27 1.13-.05 1.55-.73 2.92-.73 1.36 0 1.75.73 2.94.71 1.21-.02 1.98-1.11 2.72-2.21.86-1.27 1.21-2.5 1.23-2.56-.03-.01-2.36-.9-2.39-3.58zM14.13 5.93c.62-.76 1.05-1.8.93-2.86-.9.04-2 .6-2.65 1.35-.58.67-1.09 1.74-.95 2.76 1.01.08 2.04-.51 2.67-1.25z"/>
-      </svg>
-      <span>
-        <small>Download on the</small>
-        <strong>App Store</strong>
-      </span>
-    </a>
+    </div>
   </section>
 
   <!-- ===== Footer ===== -->
   <footer class="footer">
-    <p class="footer-disclaimer">
-      Just Football is an independent app and is <strong>not affiliated with, endorsed
-      by, sponsored by, or otherwise connected with FIFA</strong> or any of its
-      subsidiaries or affiliates. It uses no FIFA logos, emblems, official marks, or
-      branding. Team names and national flags are shown for purely descriptive,
-      informational purposes. All trademarks are the property of their respective owners.
-    </p>
     <p class="footer-meta">
       &copy; 2026 José Neto
-      &middot; <a href="privacy.html">Privacy</a>
-      &middot; <a href="mailto:football@zeneto.app?subject=Just%20Football%20Support">Support</a>
+      &middot; <a href="https://github.com/joselinoneto">GitHub</a>
+      &middot; <a href="mailto:joselinoneto@gmail.com">Email</a>
     </p>
   </footer>
 
