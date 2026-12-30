@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cosmodiem — Imagem astronômica do dia</title>
+  <meta name="description" content="O Cosmodiem coloca a Astronomy Picture of the Day da NASA no seu bolso: uma nova imagem do universo todos os dias com a história por trás dela, três décadas de acervo, favoritos, tradução no aparelho e leitura offline. Para iPhone e iPhone Duo. Sem anúncios. Sem rastreamento." />
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Cosmodiem — Imagem astronômica do dia" />
+  <meta property="og:description" content="Uma nova imagem do universo todos os dias, com a história por trás dela contada por astrônomos. Veja três décadas de acervo, guarde seus favoritos e leia no seu idioma." />
+  <meta property="og:image" content="https://zeneto.app/assets/cosmodiem/icon.png" />
+  <meta property="og:url" content="https://zeneto.app/cosmodiem/pt/" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="icon" type="image/png" href="../../assets/cosmodiem/icon.png" />
+  <link rel="apple-touch-icon" href="../../assets/cosmodiem/icon.png" />
+  <link rel="canonical" href="https://zeneto.app/cosmodiem/pt/" />
+  <link rel="alternate" hreflang="en" href="https://zeneto.app/cosmodiem/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://zeneto.app/cosmodiem/pt/" />
+  <link rel="alternate" hreflang="x-default" href="https://zeneto.app/cosmodiem/" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <style>
+    /* Cosmodiem accent: the app's night-sky indigo instead of football green */
+    :root {
+      --green: #4a45c8;
+      --green-dark: #3d38b4;
+      --green-deep: #1d1a5c;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --green: #9a97ff;
+        --green-dark: #8683f5;
+      }
+    }
+    /* The app is not on the store yet: the badge is a label, not a link */
+    .appstore-badge.soon { cursor: default; }
+    .appstore-badge.soon:hover { transform: none; filter: none; }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Nav ===== -->
+  <header class="nav">
+    <a class="nav-brand" href="#top">
+      <img src="../../assets/cosmodiem/icon.png" alt="Ícone do app Cosmodiem" width="32" height="32" />
+      <span>Cosmodiem</span>
+    </a>
+    <nav class="nav-links">
+      <a href="../../">Portfólio</a>
+      <a href="#features">Recursos</a>
+      <a href="#privacy">Privacidade</a>
+      <span class="lang"><a href="../" hreflang="en" onclick="try{localStorage.setItem('cd-lang','en')}catch(e){}">EN</a> · <strong>PT</strong></span>
+      <span class="nav-cta">Em breve</span>
+    </nav>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="top">
+    <div class="hero-copy">
+      <img class="hero-icon" src="../../assets/cosmodiem/icon.png" alt="Ícone do app Cosmodiem" width="104" height="104" />
+      <h1>Cosmodiem</h1>
+      <p class="hero-tagline">Imagem astronômica do dia.</p>
+      <p class="hero-sub">
+        Uma nova imagem do universo todos os dias, com a história por trás dela
+        contada por astrônomos. Veja três décadas de acervo, guarde seus
+        favoritos e leia no seu idioma.
+      </p>
+      <div class="hero-actions">
+        <span class="appstore-badge soon">
+          <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" fill="currentColor">
+            <path d="M16.36 12.78c-.02-2.27 1.85-3.36 1.94-3.41-1.06-1.55-2.7-1.76-3.29-1.78-1.4-.14-2.73.82-3.44.82-.71 0-1.8-.8-2.96-.78-1.52.02-2.93.88-3.71 2.24-1.58 2.74-.4 6.8 1.13 9.02.75 1.09 1.64 2.31 2.81 2.27 1.13-.05 1.55-.73 2.92-.73 1.36 0 1.75.73 2.94.71 1.21-.02 1.98-1.11 2.72-2.21.86-1.27 1.21-2.5 1.23-2.56-.03-.01-2.36-.9-2.39-3.58zM14.13 5.93c.62-.76 1.05-1.8.93-2.86-.9.04-2 .6-2.65 1.35-.58.67-1.09 1.74-.95 2.76 1.01.08 2.04-.51 2.67-1.25z"/>
+          </svg>
+          <span>
+            <small>Em breve na</small>
+            <strong>App Store</strong>
+          </span>
+        </span>
+      </div>
+      <p class="hero-trust">Sem anúncios. Sem rastreamento. Sem precisar de conta.</p>
+    </div>
+
+    <div class="hero-shot">
+      <div class="phone">
+        <img src="../../assets/cosmodiem/pt/picture.png" alt="Uma imagem no Cosmodiem: The Rings and Moons of Uranus, com data, crédito e explicação" loading="eager" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Stats strip ===== -->
+  <section class="stats">
+    <div><strong>1</strong><span>Nova imagem por dia</span></div>
+    <div><strong>1995</strong><span>O acervo começa em</span></div>
+    <div><strong>30+</strong><span>Anos de universo</span></div>
+    <div><strong>0</strong><span>Anúncios e rastreadores</span></div>
+  </section>
+
+  <!-- ===== Features ===== -->
+  <section class="features" id="features">
+    <h2>Todo o acervo, no seu bolso.</h2>
+    <p class="section-sub">
+      Todos os dias, desde 1995, a Astronomy Picture of the Day da NASA publica
+      uma imagem do nosso universo, explicada por um astrônomo profissional.
+    </p>
+
+    <div class="feature-grid">
+      <article class="feature">
+        <div class="feature-icon">✨</div>
+        <h3>Hoje</h3>
+        <p>Abra o app e veja a imagem de hoje, com título, crédito e a explicação por trás dela. Amplie com os dedos ou abra em tela cheia.</p>
+      </article>
+
+      <article class="feature">
+        <div class="feature-icon">🗂️</div>
+        <h3>O acervo</h3>
+        <p>Volte dia a dia até junho de 1995, vá direto para qualquer data ou busque pelo título. Os vídeos tocam dentro do app.</p>
+      </article>
+
+      <article class="feature">
+        <div class="feature-icon">⭐️</div>
+        <h3>Favoritos</h3>
+        <p>Marque as imagens de que você mais gosta e encontre todas em um só lugar. Se quiser, crie uma conta para mantê-las em todos os seus aparelhos.</p>
+      </article>
+
+      <article class="feature">
+        <div class="feature-icon">🌍</div>
+        <h3>No seu idioma</h3>
+        <p>As explicações são escritas em inglês. Com um toque, o título e a explicação são traduzidos no seu aparelho, com a tradução da Apple, para o idioma que você escolher.</p>
+      </article>
+
+      <article class="feature">
+        <div class="feature-icon">📤</div>
+        <h3>Salvar e compartilhar</h3>
+        <p>Salve uma imagem na sua fototeca ou compartilhe com quem você quer mostrar o céu.</p>
+      </article>
+
+      <article class="feature">
+        <div class="feature-icon">✈️</div>
+        <h3>Funciona offline</h3>
+        <p>Tudo o que você já viu fica guardado no aparelho, inclusive as imagens, e abre sem conexão.</p>
+      </article>
+
+      <article class="feature">
+        <div class="feature-icon">📱</div>
+        <h3>Feito para todas as telas</h3>
+        <p>Projetado para iPhone e para iPhone&nbsp;Duo, dobrado e aberto, nos modos claro e escuro.</p>
+      </article>
+
+      <article class="feature">
+        <div class="feature-icon">🗣️</div>
+        <h3>Acessível</h3>
+        <p>Compatível com o VoiceOver, com cada imagem descrita pela sua explicação, e com tamanhos de texto maiores.</p>
+      </article>
+
+      <article class="feature">
+        <div class="feature-icon">🚫</div>
+        <h3>Sem precisar de conta</h3>
+        <p>Todos os recursos funcionam desde a primeira vez que você abre o app. A conta é opcional e serve apenas para manter seus favoritos em todos os seus aparelhos.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== Showcase ===== -->
+  <section class="showcase">
+    <h2>Uma imagem por dia, onde você estiver lendo</h2>
+    <p class="section-sub">iPhone e iPhone Duo, dobrado e aberto.</p>
+    <div class="shot-row">
+      <figure class="shot">
+        <div class="phone phone-sm">
+          <img src="../../assets/cosmodiem/pt/favorites.png" alt="A aba Favoritos com duas imagens guardadas" loading="lazy" />
+        </div>
+        <figcaption>Favoritos</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="phone phone-sm">
+          <img src="../../assets/cosmodiem/pt/account.png" alt="A aba Conta com o idioma de tradução e os ajustes de armazenamento" loading="lazy" />
+        </div>
+        <figcaption>Tradução e armazenamento</figcaption>
+      </figure>
+      <figure class="shot shot-extra">
+        <img class="raw-shot" src="../../assets/cosmodiem/pt/duo-favorites.png" alt="Cosmodiem em um iPhone Duo aberto, com a lista ao lado da imagem" loading="lazy" />
+        <figcaption>iPhone Duo, aberto</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== Privacy ===== -->
+  <section class="privacy" id="privacy">
+    <div class="privacy-inner">
+      <h2>Sem anúncios. Sem rastreamento.</h2>
+      <p>
+        O Cosmodiem <strong>não tem anúncios nem analytics</strong>. Você pode
+        usar todos os recursos sem criar uma conta. Se decidir criar uma, seu
+        endereço de e-mail e sua lista de favoritos são guardados para que
+        acompanhem você em todos os seus aparelhos &mdash; e para mais nada.
+      </p>
+      <p>
+        A tradução acontece <strong>no seu aparelho</strong>, e salvar uma
+        imagem apenas a adiciona à sua fototeca; o app nunca a lê.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== Coming soon CTA ===== -->
+  <section class="cta">
+    <h2>Olhe para cima, todos os dias.</h2>
+    <p>Em breve na App Store. Grátis, para iPhone e iPhone Duo, em inglês e português do Brasil.</p>
+    <span class="appstore-badge soon">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" fill="currentColor">
+        <path d="M16.36 12.78c-.02-2.27 1.85-3.36 1.94-3.41-1.06-1.55-2.7-1.76-3.29-1.78-1.4-.14-2.73.82-3.44.82-.71 0-1.8-.8-2.96-.78-1.52.02-2.93.88-3.71 2.24-1.58 2.74-.4 6.8 1.13 9.02.75 1.09 1.64 2.31 2.81 2.27 1.13-.05 1.55-.73 2.92-.73 1.36 0 1.75.73 2.94.71 1.21-.02 1.98-1.11 2.72-2.21.86-1.27 1.21-2.5 1.23-2.56-.03-.01-2.36-.9-2.39-3.58zM14.13 5.93c.62-.76 1.05-1.8.93-2.86-.9.04-2 .6-2.65 1.35-.58.67-1.09 1.74-.95 2.76 1.01.08 2.04-.51 2.67-1.25z"/>
+      </svg>
+      <span>
+        <small>Em breve na</small>
+        <strong>App Store</strong>
+      </span>
+    </span>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <p class="footer-disclaimer">
+      O Cosmodiem é um app independente. <strong>Não é afiliado à NASA nem
+      endossado por ela</strong>. As imagens e explicações vêm da
+      <a href="https://apod.nasa.gov/">Astronomy Picture of the Day</a> da NASA;
+      cada imagem pertence ao autor indicado no crédito. A imagem mostrada
+      nesta página é &ldquo;The Rings and Moons of Uranus&rdquo; &mdash;
+      crédito: NASA, ESA, CSA, STScI.
+    </p>
+    <p class="footer-meta">
+      &copy; 2026 José Neto
+      &middot; <a href="../../">Portfólio</a>
+      &middot; <a href="mailto:lino@zeneto.app?subject=Cosmodiem">Contato</a>
+    </p>
+  </footer>
+
+</body>
+</html>

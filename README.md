@@ -12,11 +12,13 @@ section of the site.
 | `football/index.html` | Just Football landing page (English) |
 | `football/pt/index.html` | Just Football landing page (Brazilian Portuguese) |
 | `tinderela/index.html` | Tinderela (SC Trade Intel) project page |
+| `cosmodiem/index.html` | Cosmodiem landing page (English) |
+| `cosmodiem/pt/index.html` | Cosmodiem landing page (Brazilian Portuguese) |
 | `privacy.html` | Just Football privacy policy, English — **linked from the App Store, do not move** |
 | `pt/privacy.html` | Just Football privacy policy (Brazilian Portuguese) — same, do not move |
 | `pt/index.html` | Redirect stub → `/football/pt/` (the PT landing page's old URL) |
 | `styles.css` | All styling (light + dark mode, responsive) — shared by every page |
-| `assets/` | Just Football icon and screenshots (`assets/screenshots/en/` and `pt/`) |
+| `assets/` | Just Football icon and screenshots (`assets/screenshots/en/` and `pt/`); Cosmodiem icon and screenshots in `assets/cosmodiem/` (`en/` and `pt/`) |
 | `CNAME` | Custom domain for GitHub Pages (`zeneto.app`) |
 | `.nojekyll` | Tells GitHub Pages to serve files as-is (no Jekyll build) |
 
@@ -32,6 +34,12 @@ section of the site.
   Page at `/tinderela/`, source at
   [joselinoneto/tinderela](https://github.com/joselinoneto/tinderela); the page
   is a summary of that repo's `docs/project-report.md`.
+- **Cosmodiem** — NASA's Astronomy Picture of the Day for iPhone and iPhone Duo
+  (not on the App Store yet). Pages at `/cosmodiem/` (EN) and `/cosmodiem/pt/` (PT), with the same
+  first-visit language redirect as Just Football (`cd-lang` in localStorage); the copy follows the app's
+  App Store metadata, and the screenshots only show pictures credited to NASA
+  and its partners. When the app ships, swap the "Coming soon" badges for the
+  App Store link.
 
 To add a new project: create `<project>/index.html` (reuse `styles.css` — the
 portfolio/report classes are at the bottom), then add a card to the
