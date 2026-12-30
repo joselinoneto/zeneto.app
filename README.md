@@ -15,6 +15,7 @@ section of the site.
 | `cosmodiem/index.html` | Cosmodiem landing page (English) |
 | `cosmodiem/pt/index.html` | Cosmodiem landing page (Brazilian Portuguese) |
 | `cosmodiem/privacy.html`, `cosmodiem/support.html` | Cosmodiem privacy policy and support page, English — **the App Store's Privacy Policy and Support URLs, do not move** |
+| `cosmodiem/dedication.html`, `cosmodiem/pt/dedication.html` | Cosmodiem dedication page (EN and PT); photo in `assets/cosmodiem/dedication.jpg` |
 | `cosmodiem/pt/privacy.html`, `cosmodiem/pt/support.html` | The same two pages in Brazilian Portuguese — same, do not move |
 | `privacy.html` | Just Football privacy policy, English — **linked from the App Store, do not move** |
 | `pt/privacy.html` | Just Football privacy policy (Brazilian Portuguese) — same, do not move |
