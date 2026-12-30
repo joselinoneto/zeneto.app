@@ -47,9 +47,6 @@
         --green-dark: #8683f5;
       }
     }
-    /* The app is not on the store yet: the badge is a label, not a link */
-    .appstore-badge.soon { cursor: default; }
-    .appstore-badge.soon:hover { transform: none; filter: none; }
   </style>
 </head>
 <body>
@@ -65,7 +62,7 @@
       <a href="#features">Features</a>
       <a href="#privacy">Privacy</a>
       <span class="lang"><strong>EN</strong> · <a href="pt/" hreflang="pt-BR" onclick="try{localStorage.setItem('cd-lang','pt')}catch(e){}">PT</a></span>
-      <span class="nav-cta">Coming soon</span>
+      <a class="nav-cta" href="https://apps.apple.com/app/id6854215939">Download</a>
     </nav>
   </header>
 
@@ -81,15 +78,15 @@
         and read it in your language.
       </p>
       <div class="hero-actions">
-        <span class="appstore-badge soon">
+        <a class="appstore-badge" href="https://apps.apple.com/app/id6854215939" aria-label="Download on the App Store">
           <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" fill="currentColor">
             <path d="M16.36 12.78c-.02-2.27 1.85-3.36 1.94-3.41-1.06-1.55-2.7-1.76-3.29-1.78-1.4-.14-2.73.82-3.44.82-.71 0-1.8-.8-2.96-.78-1.52.02-2.93.88-3.71 2.24-1.58 2.74-.4 6.8 1.13 9.02.75 1.09 1.64 2.31 2.81 2.27 1.13-.05 1.55-.73 2.92-.73 1.36 0 1.75.73 2.94.71 1.21-.02 1.98-1.11 2.72-2.21.86-1.27 1.21-2.5 1.23-2.56-.03-.01-2.36-.9-2.39-3.58zM14.13 5.93c.62-.76 1.05-1.8.93-2.86-.9.04-2 .6-2.65 1.35-.58.67-1.09 1.74-.95 2.76 1.01.08 2.04-.51 2.67-1.25z"/>
           </svg>
           <span>
-            <small>Coming soon to the</small>
+            <small>Download on the</small>
             <strong>App Store</strong>
           </span>
-        </span>
+        </a>
       </div>
       <p class="hero-trust">No ads. No tracking. No account needed.</p>
     </div>
@@ -216,19 +213,19 @@
     </div>
   </section>
 
-  <!-- ===== Coming soon CTA ===== -->
+  <!-- ===== Download CTA ===== -->
   <section class="cta">
     <h2>Look up, every day.</h2>
-    <p>Coming soon to the App Store. Free, for iPhone and iPhone Duo, in English and Brazilian Portuguese.</p>
-    <span class="appstore-badge soon">
+    <p>Free on the App Store. For iPhone and iPhone Duo, in English and Brazilian Portuguese.</p>
+    <a class="appstore-badge" href="https://apps.apple.com/app/id6854215939" aria-label="Download on the App Store">
       <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" fill="currentColor">
         <path d="M16.36 12.78c-.02-2.27 1.85-3.36 1.94-3.41-1.06-1.55-2.7-1.76-3.29-1.78-1.4-.14-2.73.82-3.44.82-.71 0-1.8-.8-2.96-.78-1.52.02-2.93.88-3.71 2.24-1.58 2.74-.4 6.8 1.13 9.02.75 1.09 1.64 2.31 2.81 2.27 1.13-.05 1.55-.73 2.92-.73 1.36 0 1.75.73 2.94.71 1.21-.02 1.98-1.11 2.72-2.21.86-1.27 1.21-2.5 1.23-2.56-.03-.01-2.36-.9-2.39-3.58zM14.13 5.93c.62-.76 1.05-1.8.93-2.86-.9.04-2 .6-2.65 1.35-.58.67-1.09 1.74-.95 2.76 1.01.08 2.04-.51 2.67-1.25z"/>
       </svg>
       <span>
-        <small>Coming soon to the</small>
+        <small>Download on the</small>
         <strong>App Store</strong>
       </span>
-    </span>
+    </a>
   </section>
 
   <!-- ===== Footer ===== -->

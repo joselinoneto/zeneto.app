@@ -37,11 +37,10 @@ section of the site.
   [joselinoneto/tinderela](https://github.com/joselinoneto/tinderela); the page
   is a summary of that repo's `docs/project-report.md`.
 - **Cosmodiem** — NASA's Astronomy Picture of the Day for iPhone and iPhone Duo
-  (not on the App Store yet). Pages at `/cosmodiem/` (EN) and `/cosmodiem/pt/` (PT), with the same
+  ([App Store](https://apps.apple.com/app/id6854215939)). Pages at `/cosmodiem/` (EN) and `/cosmodiem/pt/` (PT), with the same
   first-visit language redirect as Just Football (`cd-lang` in localStorage); the copy follows the app's
   App Store metadata, and the screenshots only show pictures credited to NASA
-  and its partners. When the app ships, swap the "Coming soon" badges for the
-  App Store link.
+  and its partners.
 
 To add a new project: create `<project>/index.html` (reuse `styles.css` — the
 portfolio/report classes are at the bottom), then add a card to the
