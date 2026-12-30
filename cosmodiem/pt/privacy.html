@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cosmodiem — Política de Privacidade</title>
+  <meta name="description" content="Política de privacidade do Cosmodiem. Sem anúncios, sem analytics, sem rastreamento; a conta é opcional." />
+  <link rel="icon" type="image/png" href="../../assets/cosmodiem/icon.png" />
+  <link rel="apple-touch-icon" href="../../assets/cosmodiem/icon.png" />
+  <link rel="canonical" href="https://zeneto.app/cosmodiem/pt/privacy.html" />
+  <link rel="alternate" hreflang="en" href="https://zeneto.app/cosmodiem/privacy.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://zeneto.app/cosmodiem/pt/privacy.html" />
+  <link rel="alternate" hreflang="x-default" href="https://zeneto.app/cosmodiem/privacy.html" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <style>
+    /* Cosmodiem accent: the app's night-sky indigo instead of football green */
+    :root { --green: #4a45c8; --green-dark: #3d38b4; --green-deep: #1d1a5c; }
+    @media (prefers-color-scheme: dark) {
+      :root { --green: #9a97ff; --green-dark: #8683f5; }
+    }
+    .doc { max-width: 720px; margin: 0 auto; padding: 56px 24px 80px; }
+    .doc h1 { font-size: 2.2rem; font-weight: 800; }
+    .doc h2 { font-size: 1.3rem; margin-top: 2em; }
+    .doc h3 { font-size: 1.05rem; margin-top: 1.6em; }
+    .doc p, .doc li { color: var(--muted); margin-top: 12px; }
+    .doc p strong, .doc li strong { color: var(--ink); }
+    .doc ul { padding-left: 22px; }
+    .doc .updated { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+    .doc .btn { margin-top: 20px; }
+    .back { display: inline-block; margin-bottom: 28px; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main class="doc">
+    <a class="back" href="./">&larr; Cosmodiem</a>
+    <span class="lang" style="float:right"><a href="../privacy.html" hreflang="en" onclick="try{localStorage.setItem('cd-lang','en')}catch(e){}">EN</a> · <strong>PT</strong></span>
+    <h1>Política de Privacidade</h1>
+    <p class="updated">Última atualização: dezembro de 2026</p>
+
+    <p>
+      O Cosmodiem mostra a Astronomy Picture of the Day da NASA. O app
+      <strong>não tem anúncios, analytics nem rastreamento</strong>, e todos os
+      recursos funcionam sem criar uma conta. Esta página explica os poucos
+      dados que o app trata, e por quê.
+    </p>
+
+    <h2>O que coletamos</h2>
+    <ul>
+      <li>
+        <strong>Um identificador anônimo.</strong> Na primeira vez que o app se
+        comunica com o nosso servidor, ele entra de forma anônima e recebe um
+        ID de usuário aleatório. Esse ID não está ligado ao seu nome, ao seu
+        aparelho nem a qualquer outra informação sobre você. Ele existe para
+        que o servidor aceite os pedidos do app e guarde seus favoritos.
+      </li>
+      <li>
+        <strong>Seus favoritos e curtidas.</strong> As datas das imagens que
+        você marca ficam guardadas no nosso servidor, associadas a esse ID,
+        para que a lista possa ser mostrada de novo e acompanhe a sua conta.
+      </li>
+      <li>
+        <strong>Seu endereço de e-mail, apenas se você criar uma conta.</strong>
+        A conta é opcional e serve apenas para manter seus favoritos em todos
+        os seus aparelhos. Seu e-mail e sua senha são tratados pelo Firebase
+        Authentication, um serviço do Google; o nosso servidor nunca recebe a
+        sua senha e guarda seus favoritos associados ao ID de usuário, não ao
+        seu e-mail.
+      </li>
+    </ul>
+    <p>
+      Como em qualquer app que usa a internet, o nosso servidor e o Firebase
+      recebem o seu endereço IP quando o app se conecta. Não o usamos para
+      identificar você nem para criar um perfil seu.
+    </p>
+
+    <h2>O que fica no seu aparelho</h2>
+    <ul>
+      <li>
+        <strong>As imagens que você já viu</strong> ficam guardadas no aparelho
+        para abrir mais rápido e funcionar offline. Você pode removê-las quando
+        quiser em &ldquo;Limpar dados salvos&rdquo;, na aba Conta.
+      </li>
+      <li>
+        <strong>A tradução</strong> é feita no seu aparelho pela tradução da
+        Apple. O texto não é enviado para nós.
+      </li>
+      <li>
+        <strong>Fotos.</strong> Quando você salva uma imagem, o app apenas a
+        adiciona à sua fototeca. Ele nunca lê as suas fotos.
+      </li>
+    </ul>
+
+    <h2>Analytics, anúncios e rastreamento</h2>
+    <p>
+      Não há nenhum. O app não contém publicidade, frameworks de analytics nem
+      identificadores de publicidade, e não rastreia você em outros apps ou
+      sites.
+    </p>
+
+    <h2>Com quem compartilhamos dados</h2>
+    <p>
+      Não vendemos nem compartilhamos seus dados. O único terceiro envolvido é
+      o Google, cujo serviço Firebase Authentication faz a entrada do app e, se
+      você criar uma conta, guarda seu e-mail e sua senha em nosso nome. Veja
+      as
+      <a href="https://firebase.google.com/support/privacy">informações de privacidade do Firebase</a>.
+    </p>
+
+    <h2>Como apagar seus dados</h2>
+    <p>
+      Você pode apagar a sua conta no app, na aba Conta. Isso apaga seus
+      favoritos e curtidas do nosso servidor e remove a sua conta, incluindo o
+      seu e-mail, do Firebase. Você também pode pedir que façamos isso
+      escrevendo para
+      <a href="mailto:lino@zeneto.app?subject=Privacidade%20Cosmodiem">lino@zeneto.app</a>.
+      Apagar o app remove tudo o que ele guardou no seu aparelho.
+    </p>
+
+    <h2>Privacidade de crianças</h2>
+    <p>
+      O app não pede nenhuma informação pessoal para ser usado e não é
+      direcionado à coleta de informações de crianças.
+    </p>
+
+    <h2>Mudanças nesta política</h2>
+    <p>
+      Se esta política mudar, a versão atualizada será publicada nesta página
+      com uma nova data.
+    </p>
+
+    <h2>Contato</h2>
+    <p>
+      Dúvidas sobre privacidade? Escreva para
+      <a href="mailto:lino@zeneto.app?subject=Privacidade%20Cosmodiem">lino@zeneto.app</a>.
+    </p>
+
+    <p class="footer-disclaimer" style="margin-top:40px">
+      O Cosmodiem é um app independente. Não é afiliado à NASA nem endossado por ela. As imagens e explicações vêm da Astronomy Picture of the Day da NASA; cada imagem pertence ao autor indicado no crédito.
+    </p>
+    <p class="footer-meta">&copy; 2026 José Neto &middot; <a href="support.html">Suporte</a></p>
+  </main>
+</body>
+</html>
